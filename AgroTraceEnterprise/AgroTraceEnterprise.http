@@ -1,0 +1,6 @@
+@AgroTraceEnterprise_HostAddress = http://localhost:5062
+
+GET {{AgroTraceEnterprise_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

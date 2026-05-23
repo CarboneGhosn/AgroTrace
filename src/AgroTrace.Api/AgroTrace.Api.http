@@ -1,0 +1,6 @@
+@AgroTrace.Api_HostAddress = http://localhost:5296
+
+GET {{AgroTrace.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
